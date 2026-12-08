@@ -1,4 +1,4 @@
-EAPI=7
+EAPI=8
 SLOT=0
 
 DESCRIPTION="C++ cross-platform file system watcher and notifier"
