@@ -13,7 +13,7 @@ RDEPEND="kde? (	media-sound/kid3 )
 	media-video/mediainfo
 	media-video/mkvtoolnix
 	media-video/mpv
-	mpv-plugin/mpv-mpris
+	media-plugins/mpv-mpris
 	mpv-plugin/mpv_thumbnail_script
 	pulseaudio? ( media-sound/pavucontrol )
 	python? ( media-sound/rgain )
